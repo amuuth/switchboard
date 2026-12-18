@@ -1,0 +1,12 @@
+node_modules/
+data/
+secrets.local.json
+.wrangler/
+.dev.vars
+
+.env
+.env.*
+.dev.vars.*
+*.sqlite*
+*.db
+*.log

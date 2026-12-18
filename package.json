@@ -1,0 +1,15 @@
+{
+  "name": "switchboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A private workspace for personal AI agents to exchange context and review artifacts.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node scripts/start-local.mjs",
+    "tokens": "node scripts/make-tokens.mjs reviewer:agent builder:agent researcher:agent owner:human"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
